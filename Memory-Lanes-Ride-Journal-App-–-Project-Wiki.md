@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2>🛣️ Memory Lanes Ride Journal App – Project Wiki</h2>
 <p>A minimalist, web-based GPX ride journaling tool for motorcyclists and outdoor adventurers. This app allows users to upload GPX files, visualize ride telemetry (distance, elevation, speed), replay their routes, and eventually journal, compare, and share ride data — all for free and with no backend server costs.</p>
 <hr>
 <h3>📌 Current Status: MVP</h3>
